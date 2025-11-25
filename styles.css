@@ -1,0 +1,66 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);  /* Lighter, modern teal-blue for better satisfaction */
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Updated Option Labels - Now Lettered Buttons/Cards Without Radios */
+.option-item {
+    margin-bottom: 12px;
+}
+
+.option-label {
+    display: flex;
+    padding: 15px 20px;
+    background: #f8f9fa;
+    border: 2px solid #dee2e6;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.1em;
+    position: relative;
+    text-align: left;  /* Align letter and text */
+    user-select: none;  /* Prevent text selection */
+}
+
+.option-label:hover {
+    background: #e9ecef;
+    transform: translateX(5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.option-label.selected {
+    background: #007BFF;  /* Blue highlight when selected */
+    color: white;
+    border-color: #007BFF;
+    font-weight: 500;
+}
+
+.option-label .letter {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    background: #007BFF;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 30px;
+    font-weight: bold;
+    margin-right: 15px;
+    font-size: 0.9em;
+}
+
+.option-label.selected .letter {
+    background: white;
+    color: #007BFF;
+}
+
+/* Hide the hidden input for selected answer */
+#selectedAnswer {
+    display: none;
+}
